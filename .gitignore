@@ -1,0 +1,20 @@
+# 编译产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# 覆盖率文件
+coverage.txt
+coverage.html
+*.coverprofile
+
+# 构建目录
+bin/
+dist/
+
+# macOS
+.DS_Store
